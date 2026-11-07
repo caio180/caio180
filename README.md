@@ -71,20 +71,18 @@ Por meio de estudos contínuos e projetos práticos, procuro aprofundar meus con
 
 ## 📊 Estatísticas do GitHub
 
-![Caio GitHub Stats](https://github-readme-stats.vercel.app/api?username=caio180&show_icons=true&theme=tokyonight&bg_color=0d1117)
+![Caio GitHub Stats](https://github-stats-extended.vercel.app/api?username=caio180&show_icons=true&theme=tokyonight&bg_color=0d1117)
 
-
-
-<img 
-    align="left" 
-    alt="Linguagens e Tecnologias" 
-    height="200" 
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=caio180&theme=tokyonight&layout=compact&custom_title=Linguagens%20e%20Tecnologias&langs_count=9" 
+<img
+  align="left"
+  alt="Languages ​​and Technologies"
+  height="200"
+  src="https://github-stats-extended.vercel.app/api/top-langs/?username=caio180&theme=tokyonight&layout=compact&custom_title=Languages%20and%20Technologies&langs_count=9"
 />
 
 <br clear="left" />
-
 <br />
+
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=caio180&theme=tokyonight)
 
