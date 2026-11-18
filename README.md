@@ -67,6 +67,7 @@ Por meio de estudos contínuos e projetos práticos, procuro aprofundar meus con
 | :--- | :--- | :--- |
 | [**NextAgro**](https://github.com/caio180/NextAgro) | *Plataforma informativa sobre o agronegócio brasileiro, abordando produção agrícola (café e cana-de-açúcar), sustentabilidade, tecnologias no campo e impactos ambientais. Projeto com foco educacional e conscientização sobre o setor agro.* | `HTML/CSS/JS` `Node.js` `MySQL` |
   [**MídiaGamer BR**](https://github.com/caio180/Loja_virtual_games) | *Plataforma de loja virtual de games, voltada à apresentação e comercialização de jogos digitais e físicos, com catálogo de produtos, informações, preços e organização por categorias. Projeto acadêmico com foco no comércio eletrônico e na experiência de compra online.* | `Em Desenvolvimento` |
+  [**PlanetMatch**](https://planetmatch.onrender.com/) | *Plataforma de análise geoespacial desenvolvida para identificar regiões da Terra com características semelhantes a áreas da Lua e de Marte, utilizando dados científicos, métricas ambientais e de relevo para comparar terrenos e encontrar possíveis análogos planetários. Projeto desenvolvido para o NASA Space Apps Challenge 2026.* | `Node.js` · `TypeScript` · `React` · `NASA APIs` · 
 
 ---
 
