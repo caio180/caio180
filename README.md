@@ -24,7 +24,7 @@ Busco desenvolver soluções eficientes, funcionais e bem estruturadas, aplicand
 
 
 
-Tenho conhecimentos em tecnologias como React, Node.js, Python e MySQL, além de utilizar Git e Docker no desenvolvimento de aplicações e gerenciamento de ambientes. Utilizo Linux como sistema operacional e ambiente de desenvolvimento, buscando aproveitar suas ferramentas e recursos para aprimorar meu fluxo de trabalho.
+Tenho conhecimentos em tecnologias como React, Node.js, PHP, Python e MySQL, além de utilizar Git e Docker no desenvolvimento de aplicações e gerenciamento de ambientes. Utilizo Linux como sistema operacional e ambiente de desenvolvimento, buscando aproveitar suas ferramentas e recursos para aprimorar meu fluxo de trabalho.
 
 
 
@@ -42,10 +42,10 @@ Por meio de estudos contínuos e projetos práticos, procuro aprofundar meus con
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
 <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
 
-### 🖥️ Backend & Systems
+### 🖥️ Backend
 <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" />
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C" />
+<img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
 
 ### 🗄️ Banco de Dados
 <img src="https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white" />
@@ -65,8 +65,8 @@ Por meio de estudos contínuos e projetos práticos, procuro aprofundar meus con
 
 | Nome do Projeto | Descrição | Stack |
 | :--- | :--- | :--- |
-| [**NextAgro**](https://github.com/caio180/NextAgro) | *Plataforma informativa sobre o agronegócio brasileiro, abordando produção agrícola (café e cana-de-açúcar), sustentabilidade, tecnologias no campo e impactos ambientais. Projeto com foco educacional e conscientização sobre o setor agro.* | `HTML/CSS/JS` `Node.js` `MySQL` |
-  [**MídiaGamer BR**](https://github.com/caio180/Loja_virtual_games) | *Plataforma de loja virtual de games, voltada à apresentação e comercialização de jogos digitais e físicos, com catálogo de produtos, informações, preços e organização por categorias. Projeto acadêmico com foco no comércio eletrônico e na experiência de compra online.* | `Em Desenvolvimento` |
+| [**Materiais para Download**](https://downloads.ponce.vc/) | *Site para consulta e download de materiais informativos sobre os equipamentos da Ponce, com orientações de uso, protocolos e materiais explicativos sobre diferentes tratamentos.* | `PHP` · `JavaScript` · `Webhooks` |
+  [**MídiaGamer BR**](https://github.com/caio180/Loja_virtual_games) | *Plataforma de loja virtual de games, voltada à apresentação e comercialização de jogos digitais e físicos, com catálogo de produtos, informações, preços e organização por categorias. Projeto acadêmico com foco no comércio eletrônico e na experiência de compra online.* | `HTML/CSS/JS` · `Node.js` · `TypeScript` |
   [**PlanetMatch**](https://planetmatch.onrender.com/) | *Plataforma de análise geoespacial desenvolvida para identificar regiões da Terra com características semelhantes a áreas da Lua e de Marte, utilizando dados científicos, métricas ambientais e de relevo para comparar terrenos e encontrar possíveis análogos planetários. Projeto desenvolvido para o NASA Space Apps Challenge 2026.* | `Node.js` · `TypeScript` · `React` · `NASA APIs` · 
 
 ---
