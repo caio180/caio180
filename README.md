@@ -4,9 +4,9 @@
 
 <a href="https://git.io/typing-svg">
   <img
-    src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&amp;pause=1000&amp;color=2596BE&amp;center=true&amp;vCenter=true&amp;width=900&amp;lines=👋+Olá,+eu+sou+o+Caio!;💻+Desenvolvedor+Full+Stack"
-    alt="Typing SVG"
-  />
+  src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1200&color=2596BE&center=true&vCenter=true&width=900&lines=👋+Olá,+eu+sou+o+Caio!;💻+Desenvolvedor+Full+Stack;👋+Hello,+I'm+Caio!;💻+Full+Stack+Developer"
+  alt="Typing SVG"
+/>
 </a>
 
 
@@ -14,21 +14,30 @@
 
 ---
 
-## 🚀 Sobre mim
+## 🚀 Sobre mim | About me
 
-Sou Desenvolvedor Full Stack, com foco em desenvolvimento de software e interesse especial em back-end, bancos de dados e construção de aplicações web.
+<table>
+<tr>
+<td width="50%" valign="top">
 
+### 🇧🇷 Português
 
+Sou Desenvolvedor Full Stack e atuo no desenvolvimento de software, trabalhando na criação de aplicações web, implementação de funcionalidades, APIs e integração com bancos de dados.
 
-Busco desenvolver soluções eficientes, funcionais e bem estruturadas, aplicando meus conhecimentos em programação, lógica de desenvolvimento, integração entre sistemas e manipulação de dados. Tenho interesse em compreender diferentes etapas do desenvolvimento de software, desde a criação de interfaces até a implementação de funcionalidades e a integração com bancos de dados e APIs.
+Busco desenvolver soluções bem estruturadas e funcionais, valorizando a organização do código, boas práticas de programação e o aprimoramento contínuo dos meus conhecimentos.
 
+</td>
+<td width="50%" valign="top">
 
+### 🇺🇸 English
 
-Tenho conhecimentos em tecnologias como React, Node.js, PHP, Python e MySQL, além de utilizar Git e Docker no desenvolvimento de aplicações e gerenciamento de ambientes. Utilizo Linux como sistema operacional e ambiente de desenvolvimento, buscando aproveitar suas ferramentas e recursos para aprimorar meu fluxo de trabalho.
+I am a Full Stack Developer working in software development, focusing on building web applications, implementing features, developing APIs, and integrating databases.
 
+I strive to build well-structured and functional solutions, emphasizing code organization, programming best practices, and continuous improvement of my technical skills.
 
-
-Por meio de estudos contínuos e projetos práticos, procuro aprofundar meus conhecimentos, desenvolver minha capacidade de resolução de problemas e aplicar boas práticas de programação. Valorizo o aprendizado constante, a organização e a colaboração, buscando evoluir profissionalmente e contribuir para a criação de soluções tecnológicas de qualidade.
+</td>
+</tr>
+</table>
 
 ---
 
@@ -59,8 +68,6 @@ Por meio de estudos contínuos e projetos práticos, procuro aprofundar meus con
 
 </div>
 
----
-
 ## ✨ Projetos
 
 | Nome do Projeto | Descrição | Stack |
@@ -68,25 +75,6 @@ Por meio de estudos contínuos e projetos práticos, procuro aprofundar meus con
 | [**Materiais para Download**](https://downloads.ponce.vc/) | *Site para consulta e download de materiais informativos sobre os equipamentos da Ponce, com orientações de uso, protocolos e materiais explicativos sobre diferentes tratamentos.* | `PHP` · `JavaScript` · `Webhooks` |
   [**MídiaGamer BR**](https://github.com/caio180/Loja_virtual_games) | *Plataforma de loja virtual de games, voltada à apresentação e comercialização de jogos digitais e físicos, com catálogo de produtos, informações, preços e organização por categorias. Projeto acadêmico com foco no comércio eletrônico e na experiência de compra online.* | `HTML/CSS/JS` · `Node.js` · `TypeScript` |
   [**PlanetMatch**](https://planetmatch.onrender.com/) | *Plataforma de análise geoespacial desenvolvida para identificar regiões da Terra com características semelhantes a áreas da Lua e de Marte, utilizando dados científicos, métricas ambientais e de relevo para comparar terrenos e encontrar possíveis análogos planetários. Projeto desenvolvido para o NASA Space Apps Challenge 2026.* | `Node.js` · `TypeScript` · `React` · `NASA APIs` · 
-
----
-
-## 📊 Estatísticas do GitHub
-
-![Caio GitHub Stats](https://github-stats-extended.vercel.app/api?username=caio180&show_icons=true&theme=tokyonight&bg_color=0d1117)
-
-<img
-  align="left"
-  alt="Languages ​​and Technologies"
-  height="200"
-  src="https://github-stats-extended.vercel.app/api/top-langs/?username=caio180&theme=tokyonight&layout=compact&custom_title=Languages%20and%20Technologies&langs_count=9"
-/>
-
-<br clear="left" />
-<br />
-
-
-![GitHub Streak](https://streak-stats.demolab.com?user=caio180&theme=tokyonight)
 
 ---
 
